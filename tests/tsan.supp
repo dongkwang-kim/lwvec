@@ -1,0 +1,4 @@
+# Benign by design (see src/layout.h): an append writes entry n of a partition's last 32-entry block while a coded
+# search runs the block kernel over the whole block; the reader only uses entries below the count it loaded (acquire),
+# so the lanes it shares with the writer are padding whose estimates are discarded.
+race:reflexdb::RaBitQ::Encode
